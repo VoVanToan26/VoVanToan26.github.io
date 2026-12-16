@@ -5,25 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Vo Van Toan - Backend PHP Developer with nearly 5 years of experience in Yii2, Laravel, MySQL, RESTful APIs, CRM systems, and third-party integrations.">
   <title>Vo Van Toan | Backend PHP Developer</title>
+  <meta name="theme-color" content="#08111f">
+  <meta property="og:title" content="Vo Van Toan | Backend PHP Developer">
+  <meta property="og:description" content="CRM systems, RESTful APIs, and third-party integrations: VoIP, Zalo ZNS, Shopify, MISA AMIS, Microsoft Teams.">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2338bdf8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='bold' text-anchor='middle' fill='%2307111f'%3EVT%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#skills">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Go to top">
       <span class="brand-mark">VT</span>
       <span>Vo Van Toan</span>
     </a>
     <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="theme-switcher" aria-label="Theme color">
-      <button class="theme-dot theme-dot-blue" type="button" data-theme="blue" aria-label="Blue theme"></button>
-      <button class="theme-dot theme-dot-green" type="button" data-theme="green" aria-label="Green theme"></button>
-      <button class="theme-dot theme-dot-violet" type="button" data-theme="violet" aria-label="Violet theme"></button>
-      <button class="theme-dot theme-dot-amber" type="button" data-theme="amber" aria-label="Amber theme"></button>
+      <button class="theme-dot theme-dot-blue" type="button" data-theme="blue" aria-pressed="false" aria-label="Blue theme"></button>
+      <button class="theme-dot theme-dot-green" type="button" data-theme="green" aria-pressed="false" aria-label="Green theme"></button>
+      <button class="theme-dot theme-dot-violet" type="button" data-theme="violet" aria-pressed="false" aria-label="Violet theme"></button>
+      <button class="theme-dot theme-dot-amber" type="button" data-theme="amber" aria-pressed="false" aria-label="Amber theme"></button>
     </div>
   </header>
 
@@ -31,7 +39,7 @@
     <section class="hero section reveal">
       <div class="hero-copy">
         <p class="eyebrow">Backend Developer · PHP · Yii2 · Laravel · MySQL</p>
-        <h1>Backend developer specializing in CRM, REST APIs, and third-party integrations.</h1>
+        <h1>Backend developer specializing in <span class="grad">CRM, REST APIs,</span> and third-party integrations.</h1>
         <p class="hero-text">Backend PHP Developer with nearly 5 years of experience. My core strengths are CRM systems, RESTful API design, and integrating third-party services such as VoIP, Zalo ZNS, Shopify, MISA AMIS, and Microsoft Teams — including a dental CRM serving nearly 30 branches and about 200,000 customers.</p>
         <div class="scan-strip" aria-label="Recruiter quick scan">
           <span>Core strengths: CRM · REST API · Integration</span>
@@ -41,6 +49,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#contact">Contact me</a>
           <a class="button button-secondary" href="#projects">View backend proof</a>
+          <button class="button button-ghost" type="button" id="print-cv">Print / Save PDF</button>
         </div>
       </div>
       <aside class="profile-panel" aria-label="Profile summary">
@@ -62,7 +71,7 @@
       </aside>
     </section>
 
-    <section class="section summary-grid reveal" aria-label="Professional highlights">
+    <section class="section summary-grid reveal stagger" aria-label="Professional highlights">
       <article class="summary-item">
         <span class="summary-number">~5</span>
         <h2>Years building software</h2>
@@ -85,7 +94,7 @@
         <p class="section-label">Recruiter scan</p>
         <h2 class="section-title">Why I fit backend roles</h2>
       </div>
-      <div class="lead-list">
+      <div class="lead-list stagger">
         <article>
           <span class="card-icon">01</span>
           <h3>CRM & REST API specialist</h3>
@@ -120,8 +129,8 @@
         <p class="section-label">Skills</p>
         <h2 class="section-title">Backend-focused toolkit</h2>
       </div>
-      <div class="skill-groups">
-        <article class="skill-group">
+      <div class="skill-groups stagger">
+        <article class="skill-group skill-wide">
           <h3>Backend</h3>
           <ul class="tag-list">
             <li>PHP</li>
@@ -130,7 +139,25 @@
             <li>RESTful API design</li>
           </ul>
         </article>
-        <article class="skill-group">
+        <article class="skill-group skill-wide">
+          <h3>Third-party integrations</h3>
+          <ul class="tag-list">
+            <li>VoIP</li>
+            <li>Zalo ZNS</li>
+            <li>Shopify GraphQL API</li>
+            <li>MISA AMIS</li>
+            <li>Microsoft Teams</li>
+          </ul>
+        </article>
+        <article class="skill-group skill-wide">
+          <h3>Data</h3>
+          <ul class="tag-list">
+            <li>MySQL</li>
+            <li>PostgreSQL (basic)</li>
+            <li>Redis (basic)</li>
+          </ul>
+        </article>
+        <article class="skill-group skill-half">
           <h3>Frontend</h3>
           <ul class="tag-list">
             <li>HTML</li>
@@ -141,17 +168,9 @@
             <li>Bootstrap</li>
           </ul>
         </article>
-        <article class="skill-group">
-          <h3>Data, tools & integrations</h3>
+        <article class="skill-group skill-half">
+          <h3>Tools &amp; AI</h3>
           <ul class="tag-list">
-            <li>MySQL</li>
-            <li>PostgreSQL (basic)</li>
-            <li>Redis (basic)</li>
-            <li>Shopify GraphQL API</li>
-            <li>VoIP</li>
-            <li>Zalo ZNS</li>
-            <li>MISA AMIS</li>
-            <li>Microsoft Teams</li>
             <li>Postman</li>
             <li>Docker (basic)</li>
             <li>Git/GitHub</li>
@@ -169,7 +188,7 @@
         <p class="section-label">Experience</p>
         <h2 class="section-title">Professional timeline</h2>
       </div>
-      <div class="timeline">
+      <div class="timeline stagger">
         <article class="timeline-item">
           <div class="timeline-date">Jan 2024 - Now</div>
           <div class="timeline-content">
@@ -225,7 +244,7 @@
         <p class="section-label">Projects</p>
         <h2 class="section-title">Selected CV projects</h2>
       </div>
-      <div class="project-grid">
+      <div class="project-grid stagger">
         <article class="project-card">
           <div class="project-meta">Nha Khoa Viet My · Backend Developer</div>
           <h3>Dental CRM System</h3>
@@ -297,7 +316,7 @@
         <h2 class="section-title">Ready for backend-focused opportunities.</h2>
         <p class="contact-copy">Best fit: CRM systems, RESTful APIs, and third-party integrations (VoIP, Zalo ZNS, Shopify, MISA AMIS, Microsoft Teams) on a PHP/Yii2/Laravel/MySQL backend.</p>
       </div>
-      <div class="contact-links">
+      <div class="contact-links stagger">
         <a class="contact-link contact-mail" href="mailto:vantoanvo26@gmail.com"><span class="link-icon">@</span><span><small>Email</small>vantoanvo26@gmail.com</span></a>
         <a class="contact-link contact-phone" href="tel:+84378708893"><span class="link-icon">☎</span><span><small>Phone</small>+84 378 708 893</span></a>
         <a class="contact-link contact-github" href="https://github.com/VoVanToan26" target="_blank" rel="noreferrer"><span class="link-icon">GH</span><span><small>GitHub</small>github.com/VoVanToan26</span></a>
